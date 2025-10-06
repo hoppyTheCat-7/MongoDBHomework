@@ -1,0 +1,188 @@
+[
+    {
+        "recipeName": "Courgette Salad",
+        "preptime": 20,
+        "ingredients": [
+            {
+                "name": "courgette",
+                "quantity": "1"
+            },
+            {
+                "name": "goat cheese",
+                "quantity": "50gr"
+            },
+            {
+                "name": "chili pepper",
+                "quantity": "1"
+            },
+            {
+                "name": "garlic",
+                "quantity": "1 clove"
+            },
+            {
+                "name": "mint",
+                "quantity": "5-7 leaves"
+            },
+            {
+                "name": "salt",
+                "quantity": "a pinch"
+            },
+            {
+                "name": "olive oil",
+                "quantity": "3 Tbsp"
+            },
+            {
+                "name": "white-vine vinegar",
+                "quantity": "a splash"
+            }
+        ],
+        "method": {
+            "firstStep": "In a large bowl, mix together some olive oil and white-vine vinegar.",
+            "secondStep": "Slice the garlic and the deseeded chili pepper and add them to the dressing.",
+            "thirdStep": "Using a peeler, slice the courgette lengthways as thinly as possible and toss everything in the bowl.",
+            "fourthStep": "Season with salt and chopped mint, and sprinkle with crumbled goat cheese on top.",
+            "fifthStep": "Finally, drizzle some more olive oil over the goat cheese."
+        }
+    },
+    {
+        "recipeName": "Summer Salad",
+        "preptime": 15,
+        "ingredients": [
+            {
+                "name": "rocket",
+                "quantity": "125gr"
+            },
+            {
+                "name": "Gorgonzola cheese",
+                "quantity": "150gr"
+            },
+            {
+                "name": "pears",
+                "quantity": "2"
+            },
+            {
+                "name": "walnuts",
+                "quantity": "4"
+            },
+            {
+                "name": "black pepper",
+                "quantity": "a pinch"
+            },
+            {
+                "name": "salt",
+                "quantity": "a pinch"
+            },
+            {
+                "name": "olive oil",
+                "quantity": "3 Tbsp"
+            },
+            {
+                "name": "balsamic vinegar",
+                "quantity": "a splash"
+            }
+        ],
+        "method": {
+            "firstStep": "Rinse and drain the rocket well, and place it on a platter.",
+            "secondStep": "Then, season with salt and black pepper, add the olive oil and the balsamic vinegar and toss well.",
+            "thirdStep": "Crumble the gorgonzola cheese on top.",
+            "fourthStep": "Arrange pear wedges and walnut kernels on opposite sides of the platter.",
+            "fifthStep": "Drizzle a small amount of balsamic cream over the top."
+        }
+    },
+    {
+        "recipeName": "Panzanella Salad",
+        "preptime": 30,
+        "ingredients": [
+            {
+                "name": "cherry tomatoes",
+                "quantity": "400gr"
+            },
+            {
+                "name": "cucumber",
+                "quantity": "1"
+            },
+            {
+                "name": "red onion",
+                "quantity": "1"
+            },
+            {
+                "name": "garlic",
+                "quantity": "3 cloves"
+            },
+            {
+                "name": "baby mozzarella",
+                "quantity": "100gr"
+            },
+            {
+                "name": "bread",
+                "quantity": "3 slices"
+            },
+            {
+                "name": "olive oil",
+                "quantity": "4 Tbsp"
+            },
+            {
+                "name": "balsamic vinegar",
+                "quantity": "1Tbsp"
+            },
+            {
+                "name": "salt",
+                "quantity": "a pinch"
+            },
+            {
+                "name": "black pepper",
+                "quantity": "a pinch"
+            },
+            {
+                "name": "fresh basel",
+                "quantity": "a handful"
+            }
+        ],
+        "method": {
+            "firstStep": "Chop the vegies and mix them with the herbs in a large bowl.",
+            "secondStep": "Combine them with toasted bread cubes, baby mozzarella and the dressing of olive oil and balsamic vinegar.",
+            "thirdStep": "Toss everything to coat and add the seasoning to taste",
+            "fourthStep": "Cover the bowl and refrigirate for 30 minutes, tossing occasionally until the dressing is absorbed by the bread."
+        }
+    },
+    {
+        "recipeName": "Taratur Salad",
+        "preptime": 20,
+        "ingredients": [
+            {
+                "name": "cucumber",
+                "quantity": "1"
+            },
+            {
+                "name": "garlic",
+                "quantity": "2 cloves"
+            },
+            {
+                "name": "sour cream",
+                "quantity": "400gr"
+            },
+            {
+                "name": "walnuts",
+                "quantity": "3"
+            },
+            {
+                "name": "dill",
+                "quantity": "1tsp"
+            },
+            {
+                "name": "salt",
+                "quantity": "a pinch"
+            },
+            {
+                "name": "olive oil",
+                "quantity": "5 Tbsp"
+            }
+        ],
+        "method": {
+            "firstStep": "Place the garlic cloves in a mortar, add some salt, then, crush them with a pestle to release their oil.",
+            "secondStep": "Once the garlic turns into a smooth paste, add the walnuts and crush them with the pestle.",
+            "thirdStep": "Dice the cucumber finely and combine it with the paste in a bowl.",
+            "fourthStep": "Stir in the sour cream, the olive oil and the dill until well integrated and put the bowl in the fridge to chill."
+        }
+    }
+]

@@ -1,0 +1,92 @@
+[
+    {
+        "make": "Shkoda",
+        "model": "Octavia",
+        "bodyStyle": "sedan",
+        "color": "silver",
+        "transmission": "manual",
+        "fuelType": "Gasoline",
+        "productionYear": 2020,
+        "rentalPrice": 80,
+        "isAvailable": true
+    },
+    {
+        "make": "Ford",
+        "model": "Focus",
+        "bodyStyle": "hatchback",
+        "color": "white",
+        "transmission":"manual",
+        "fuelType": "Gasoline",
+        "productionYear": 2023,
+        "rentalPrice": 60,
+        "isAvailable": true
+    },
+    {
+        "make": "Volkswagen",
+        "model": "Transporter",
+        "bodyStyle": "van 8+1",
+        "color": "white",
+        "transmission":"manual",
+        "fuelType": "Diesel",
+        "productionYear": 2022,
+        "rentalPrice": 120,
+        "isAvailable": false
+    },
+    {
+        "make": "Opel",
+        "model": "Astra",
+        "bodyStyle": "station wagon",
+        "color": "grey",
+        "transmission":"manual",
+        "fuelType": "Diesel",
+        "productionYear": 2020,
+        "rentalPrice": 70,
+        "isAvailable": false
+    },
+    {
+        "make": "Dacia",
+        "model": "Duster",
+        "bodyStyle": "4WD (SUV)",
+        "color": "blue",
+        "transmission":"manual",
+        "fuelType": "Diesel",
+        "productionYear": 2024,
+        "rentalPrice": 100,
+        "isAvailable": true
+    },
+    {
+        "make": "Mazda",
+        "model": "MX-5 Miata",
+        "bodyStyle": "convertible",
+        "color": "red",
+        "transmission":"automatic",
+        "fuelType": "Gasoline",
+        "productionYear": 2023,
+        "rentalPrice": 100,
+        "isAvailable": true
+    },
+    {
+        "make": "Fiat",
+        "model": "Fiat 500",
+        "bodyStyle": "hatchback",
+        "color": "red",
+        "transmission":"automatic",
+        "fuelType": "Gasoline",
+        "productionYear": 2024,
+        "rentalPrice": 50,
+        "isAvailable": true
+    }
+]
+
+// Bonus to add:
+{
+        "make": "Volkswagen",
+        "model": "Passat",
+        "bodyStyle": "sedan",
+        "color": "black",
+        "transmission":"manual",
+        "fuelType": "Diesel",
+        "productionYear": 2020,
+        "rentalPrice": 100,
+        "isAvailable": true
+    }
